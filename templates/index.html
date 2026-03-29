@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Outfit Recommender</title>
+</head>
+<body>
+
+<h2>Outfit Recommender</h2>
+
+<form action="/predict" method="post">
+
+Temperature: <input type="number" name="temp"><br><br>
+
+Weather:
+<select name="weather">
+<option>sunny</option>
+<option>rainy</option>
+<option>cloudy</option>
+<option>cold</option>
+</select><br><br>
+
+Mood:
+<select name="mood">
+<option>happy</option>
+<option>sad</option>
+<option>confident</option>
+<option>lazy</option>
+<option>romantic</option>
+</select><br><br>
+
+Occasion:
+<select name="occasion">
+<option>casual</option>
+<option>college</option>
+<option>party</option>
+<option>home</option>
+<option>outing</option>
+</select><br><br>
+
+<input type="submit" value="Get Outfit">
+
+</form>
+
+{% if result %}
+<h3>Recommended Outfit: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
